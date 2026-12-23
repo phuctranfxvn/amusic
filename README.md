@@ -6,6 +6,9 @@ Version 1.0 · by Felix VNM · English and Vietnamese UI (switch in **Settings �
 
 Requires macOS 27 and an Apple ID with an active Apple Music subscription. Use it only for content you are entitled to, for personal use.
 
+> [!CAUTION]
+> This project is for education, research and learning only. Do not use it for commercial purposes. The author accepts no liability for any use outside this purpose.
+
 ## Run
 
 Needs Go 1.27.5+ (`brew install go`) and Swift 6.4 (Command Line Tools or Xcode).
