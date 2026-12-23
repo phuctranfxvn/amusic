@@ -5,6 +5,7 @@
 #   scripts/build-app.sh            # release build for this Mac's architecture
 #   CONFIG=debug scripts/build-app.sh
 #   UNIVERSAL=1 scripts/build-app.sh  # universal helper (the app needs Xcode for universal)
+#   SIGN_ID="Developer ID Application: Name (TEAMID)" scripts/build-app.sh
 set -eu
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
@@ -61,9 +62,20 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 </plist>
 PLIST
 
-# Ad-hoc signature so Gatekeeper and notifications accept the local build.
-# Release builds replace this with a Developer ID signature and notarization.
-codesign --force --sign - "$APP/Contents/Helpers/amusic-dl"
-codesign --force --sign - "$APP"
+# SIGN_ID="-" (default) is an ad-hoc signature: fine on this Mac, but other Macs
+# need "Open Anyway". A "Developer ID Application: …" identity also turns on the
+# hardened runtime and a secure timestamp, which notarization requires.
+SIGN_ID=${SIGN_ID:--}
+sign() {
+    if [ "$SIGN_ID" = "-" ]; then
+        codesign --force --sign - "$1"
+    else
+        codesign --force --sign "$SIGN_ID" --options runtime --timestamp "$1"
+    fi
+}
+# Inside out: the helper first, then the bundle that seals it.
+sign "$APP/Contents/Helpers/amusic-dl"
+sign "$APP"
+codesign --verify --strict "$APP"
 
 echo "==> $APP"

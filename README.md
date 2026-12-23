@@ -14,6 +14,14 @@ Needs Go 1.27.5+ (`brew install go`) and Swift 6.4 (Command Line Tools or Xcode)
 make run     # builds build/amusic.app (app + helper) and opens it
 make dev     # runs the app from source with `swift run`
 make test    # translation check, Go and Swift tests
+make dmg     # builds build/amusic-<version>.dmg to install on other Macs
+```
+
+The default DMG is ad-hoc signed: on another Mac, the first launch is blocked until you click **Open Anyway** in System Settings → Privacy & Security. With an Apple Developer account, sign and notarize it so it opens without warnings:
+
+```sh
+xcrun notarytool store-credentials amusic --apple-id <email> --team-id <TEAMID>   # once
+make dmg SIGN_ID="Developer ID Application: <Name> (<TEAMID>)" NOTARY_PROFILE=amusic
 ```
 
 Then open **Account** to sign in, paste links on **Download**, and press **Download** (⌘↩).
