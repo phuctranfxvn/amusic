@@ -1,0 +1,8 @@
+github.com/Eyevinn/mp4ff v0.64.0 h1:9uKPANQjulMzv13BiNVEI/JKUV4d9tko5XqJH2dsWbg=
+github.com/Eyevinn/mp4ff v0.64.0/go.mod h1:97zsDIJUiDTYqKpqq/b1K9foamxXmvsgE4GdPrPK3ks=
+github.com/SyngUp/amcore-hiro-go v1.9.0 h1:TQ++pSdCiN0S9UyM8jYcjKuqCtmxhc/3mI1/WQpO3k8=
+github.com/SyngUp/amcore-hiro-go v1.9.0/go.mod h1:v6b3l5gkaafCZnk4ukZMYYisnPQGOvzX5x1OhBqT/l0=
+github.com/go-test/deep v1.1.0 h1:WOcxcdHcvdgThNXjw0t76K42FXTU7HpNQWHpA2HHNlg=
+github.com/go-test/deep v1.1.0/go.mod h1:5C2ZWiW0ErCdrYzpqxLbTX7MG14M9iiw8DgHncVwcsE=
+golang.org/x/time v0.16.0 h1:vMb6ptszcQMkcwiRTAuNNU50gom6++Q/6gY2hDM6VDE=
+golang.org/x/time v0.16.0/go.mod h1:rVKOqvZeKvrDKTQiAHJ7wmwP0RzleSphoEA9RcdLA0s=

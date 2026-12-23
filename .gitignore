@@ -1,0 +1,7 @@
+.DS_Store
+/helpers/amusic-dl/bin/
+/build/
+/.build/
+*.part
+/app/.build/
+/app/.swiftpm/

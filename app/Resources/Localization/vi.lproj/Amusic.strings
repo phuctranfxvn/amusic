@@ -1,0 +1,198 @@
+/* amusic: Vietnamese UI strings.
+   The key is the English text used in the source (L("…")). Keep format
+   specifiers (%@, %lld) in the same order. Check with `make check-strings`. */
+
+/* Sidebar and menu */
+"App" = "Ứng dụng";
+"Download" = "Tải xuống";
+"History" = "Lịch sử";
+"Account" = "Tài khoản";
+"Settings" = "Cài đặt";
+"Output" = "Thư mục lưu";
+"Open the output folder in Finder" = "Mở thư mục lưu trong Finder";
+"Apple Music downloader" = "Tải nhạc Apple Music";
+"Download…" = "Tải xuống…";
+"About amusic" = "Giới thiệu amusic";
+"Download music from Apple Music links." = "Tải nhạc từ link Apple Music.";
+"Author: %@" = "Tác giả: %@";
+"License: %@" = "Giấy phép: %@";
+"Version %@" = "Phiên bản %@";
+
+/* Session badge */
+"Checking…" = "Đang kiểm tra…";
+"Not signed in" = "Chưa đăng nhập";
+"Click to sign in to Apple Music" = "Bấm để đăng nhập Apple Music";
+"Session Active · %@" = "Đã đăng nhập · %@";
+"Session error" = "Lỗi phiên";
+
+/* Notifications */
+"Download failed" = "Tải thất bại";
+"Download finished" = "Đã tải xong";
+"error" = "lỗi";
+"%@ · %lld tracks" = "%@ · %lld bài";
+
+/* Download screen */
+"Paste a song, album or playlist link to download it as Lossless, Hi-Res, Dolby Atmos or AAC." = "Dán link bài hát, album hoặc playlist để tải về dạng Lossless, Hi-Res, Dolby Atmos hoặc AAC.";
+"Apple Music Link" = "Link Apple Music";
+"Paste" = "Dán";
+"(paste one or more links, one per line)" = "(dán một hoặc nhiều link, mỗi dòng một link)";
+"%lld lines are not Apple Music links: %@" = "%lld dòng không phải link Apple Music: %@";
+"%lld links, one job each" = "%lld link, mỗi link là một lượt tải";
+"Audio Quality" = "Chất lượng âm thanh";
+"Lyrics" = "Lời bài hát";
+"Embed lyrics; also save a .lrc file when they are time-synced" = "Nhúng lời bài hát; lưu thêm file .lrc nếu lời có đồng bộ thời gian";
+"Artwork" = "Ảnh bìa";
+"Embed the cover and save cover.jpg" = "Nhúng ảnh bìa và lưu cover.jpg";
+"Sidecars" = "File kèm";
+"Save album.json / playlist.json" = "Lưu album.json / playlist.json";
+"Write an .m3u8 playlist for albums and playlists" = "Tạo playlist .m3u8 cho album và playlist";
+"Overwrite" = "Ghi đè";
+"Replace files that already exist (default: skip them)" = "Ghi đè file đã có (mặc định: bỏ qua)";
+"Loading track list…" = "Đang tải danh sách bài…";
+"Clear links" = "Xoá link";
+"Downloads" = "Lượt tải";
+"Cancel all" = "Huỷ tất cả";
+"Clear Finished" = "Xoá lượt đã xong";
+"No downloads yet" = "Chưa có lượt tải nào";
+"Paste a link above, then press Download (⌘↩)." = "Dán link ở trên rồi bấm Tải xuống (⌘↩).";
+"Download %lld tracks" = "Tải %lld bài";
+"Output Folder" = "Thư mục lưu";
+"Choose…" = "Chọn…";
+"Choose" = "Chọn";
+"Reset to ~/Music" = "Về ~/Music";
+"Open in Finder" = "Mở trong Finder";
+"Folder pattern, e.g. {album_artist}/{year} - {album}" = "Mẫu thư mục, ví dụ {album_artist}/{year} - {album}";
+"Variables:" = "Biến:";
+"amusic-dl not found" = "Không tìm thấy amusic-dl";
+"Run `make build` in helpers/amusic-dl, or set its path in Settings." = "Chạy `make build` trong helpers/amusic-dl, hoặc chỉ đường dẫn trong Cài đặt.";
+"Not signed in to Apple Music" = "Chưa đăng nhập Apple Music";
+"Track lists and previews work without signing in, but downloading needs an account." = "Xem danh sách bài và nghe thử không cần đăng nhập, nhưng tải về thì cần tài khoản.";
+
+/* Track list and previews */
+"Deselect all" = "Bỏ chọn tất cả";
+"Select all" = "Chọn tất cả";
+"%lld/%lld tracks selected" = "Đã chọn %lld/%lld bài";
+"Preview" = "Nghe thử";
+"Play the preview clips one after another" = "Nghe lần lượt các đoạn nghe thử";
+"Show less" = "Thu gọn";
+"Show %lld more tracks" = "Hiện thêm %lld bài";
+"Album" = "Album";
+"Playlist" = "Playlist";
+"Song" = "Bài hát";
+"Could not play the preview" = "Không phát được bản nghe thử";
+"No preview for this track" = "Bài này không có bản nghe thử";
+"Play preview (30–90 s)" = "Nghe thử (30–90 giây)";
+"Stop preview" = "Dừng nghe thử";
+
+/* Job rows */
+"%lld/%lld tracks" = "%lld/%lld bài";
+"Tracks (%lld)" = "Danh sách bài (%lld)";
+"Live Console (%lld)" = "Nhật ký (%lld)";
+"Retry" = "Thử lại";
+"Finder" = "Finder";
+"Cancel" = "Huỷ";
+"Remove from the list (files are kept)" = "Xoá khỏi danh sách (file vẫn giữ nguyên)";
+"Waiting for its turn…" = "Đang chờ tới lượt…";
+"Downloading: %@" = "Đang tải: %@";
+"Reading track info…" = "Đang đọc thông tin…";
+"Saved to %@" = "Đã lưu vào %@";
+"%lld already saved" = "%lld bài đã có";
+"%lld failed" = "%lld bài lỗi";
+"%lld warnings" = "%lld cảnh báo";
+"%lld saved" = "%lld bài đã lưu";
+"fallback" = "chất lượng thấp hơn";
+"Copy log" = "Chép nhật ký";
+
+/* Job status */
+"Queued" = "Đang chờ";
+"Downloading" = "Đang tải";
+"Completed" = "Hoàn tất";
+"With errors" = "Có lỗi";
+"Failed" = "Thất bại";
+"Cancelled" = "Đã huỷ";
+"Already saved, skipped" = "Đã có, bỏ qua";
+"amusic-dl exited with code %lld" = "amusic-dl thoát với mã %lld";
+
+/* Quality and folder layout */
+"Lossless ALAC, up to 24-bit/48 kHz" = "Lossless ALAC, tối đa 24-bit/48 kHz";
+"Hi-Res Lossless, up to 24-bit/192 kHz" = "Hi-Res Lossless, tối đa 24-bit/192 kHz";
+"Best quality each track offers" = "Chất lượng tốt nhất mà mỗi bài có";
+"Artist / Album" = "Nghệ sĩ / Album";
+"Artist" = "Nghệ sĩ";
+"Custom" = "Tuỳ chỉnh";
+"amusic-dl not found. Build it with `make build` in helpers/amusic-dl or set its path in Settings." = "Không tìm thấy amusic-dl. Build bằng `make build` trong helpers/amusic-dl hoặc chỉ đường dẫn trong Cài đặt.";
+
+/* History */
+"%lld finished downloads" = "%lld lượt tải đã xong";
+"No history yet" = "Chưa có lịch sử";
+"Finished downloads will show up here." = "Các lượt tải xong sẽ hiện ở đây.";
+"Search by title, artist or link" = "Tìm theo tên, nghệ sĩ, link";
+"Clear History" = "Xoá lịch sử";
+"Clear all history?" = "Xoá toàn bộ lịch sử?";
+"Clear" = "Xoá";
+"Downloaded music files are not deleted." = "File nhạc đã tải không bị xoá.";
+"Title" = "Tên";
+"Quality" = "Chất lượng";
+"Status" = "Trạng thái";
+"Tracks" = "Bài";
+"(+%lld failed)" = "(+%lld lỗi)";
+"Size" = "Dung lượng";
+"Date" = "Thời gian";
+"Show in Finder" = "Mở trong Finder";
+"Download Again" = "Tải lại";
+"Copy Link" = "Chép link";
+"Remove from History" = "Xoá khỏi lịch sử";
+
+/* Account */
+"The Apple Music account used for downloads." = "Tài khoản Apple Music dùng để tải nhạc.";
+"Checking session…" = "Đang kiểm tra phiên…";
+"Could not read the account" = "Không đọc được tài khoản";
+"Requires an Apple ID with an active Apple Music subscription. Only download content you are entitled to, for personal use. amusic never stores your password; the sign-in session is kept in ~/Library/Application Support/amusic/state." = "Cần Apple ID có gói Apple Music còn hiệu lực. Chỉ tải nội dung bạn được quyền nghe, cho mục đích cá nhân. amusic không lưu mật khẩu; phiên đăng nhập nằm trong ~/Library/Application Support/amusic/state.";
+"Storefront %@" = "Khu vực %@";
+"Verified" = "Đã xác minh";
+"Session problem" = "Phiên có vấn đề";
+"Locked" = "Bị khoá";
+"Check Session" = "Kiểm tra phiên";
+"Sign Out" = "Đăng xuất";
+"Wait for downloads to finish before signing out" = "Đợi các lượt tải xong rồi đăng xuất";
+"Sign out %@?" = "Đăng xuất %@?";
+"Sign in to Apple Music" = "Đăng nhập Apple Music";
+"Enter the 6-digit code Apple just sent to your devices." = "Nhập mã 6 số Apple vừa gửi tới thiết bị của bạn.";
+"Verify" = "Xác nhận";
+"Apple ID (email)" = "Apple ID (email)";
+"Password" = "Mật khẩu";
+"Sign In" = "Đăng nhập";
+"Signing in…" = "Đang đăng nhập…";
+"Could not read the account status" = "Không đọc được trạng thái tài khoản";
+"Session valid · %@ · %lld ms" = "Phiên hợp lệ · %@ · %lld ms";
+"Check failed: %@" = "Kiểm tra thất bại: %@";
+"Wrong code, try again." = "Sai mã, hãy thử lại.";
+"Sign-in failed (code %lld)" = "Đăng nhập thất bại (mã %lld)";
+"Wrong Apple ID or password." = "Sai Apple ID hoặc mật khẩu.";
+"Sign-in cancelled." = "Đã huỷ đăng nhập.";
+"Could not read the link" = "Không đọc được link";
+
+/* Settings */
+"Language" = "Ngôn ngữ";
+"Interface language" = "Ngôn ngữ giao diện";
+"System" = "Theo hệ thống";
+"File name" = "Tên file";
+"Leave empty for the default. Variables:" = "Để trống để dùng mặc định. Biến:";
+"Numbers can be zero-padded, e.g. {track:02}." = "Số có thể thêm số 0 ở đầu, ví dụ {track:02}.";
+"Artwork size" = "Kích thước ảnh bìa";
+"Original" = "Gốc";
+"Fail tracks that lack the chosen quality (no automatic fallback)" = "Báo lỗi khi bài không có chất lượng đã chọn (không tự lùi xuống)";
+"Performance" = "Hiệu năng";
+"Tracks downloaded in parallel per job" = "Số bài tải song song trong một lượt";
+"Jobs running at the same time" = "Số lượt tải chạy cùng lúc";
+"Keep this at 1: the SDK recommends a single process writing to the sign-in folder at a time." = "Nên để 1: SDK khuyên chỉ một tiến trình ghi vào thư mục đăng nhập tại một thời điểm.";
+"Notifications" = "Thông báo";
+"Notify when downloads finish (while amusic is in the background)" = "Thông báo khi tải xong (lúc amusic chạy nền)";
+"Advanced" = "Nâng cao";
+"amusic-dl path" = "Đường dẫn amusic-dl";
+"Automatic" = "Tự động";
+"In use" = "Đang dùng";
+"Not found" = "Không tìm thấy";
+"Open Data Folder" = "Mở thư mục dữ liệu";
+"Find Helper Again" = "Tìm lại helper";
+"About" = "Giới thiệu";
